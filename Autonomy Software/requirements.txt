@@ -2,7 +2,7 @@ ArducamDepthCamera==0.1.21
 bidict==0.23.1
 blinker==1.9.0
 click==8.3.0
-dnspython==2.8.0
+dnspython==2.9.2
 eventlet==0.40.4
 fastcrc==0.3.4
 Flask==3.1.2
