@@ -18,7 +18,7 @@ numpy==1.26.4
 opencv-python==4.11.0.86
 pymavlink==2.4.49
 pyserial==3.5
-python-engineio==4.12.3
+python-engineio==4.13.2
 python-socketio==5.15.0
 simple-websocket==1.1.0
 Werkzeug==3.1.3
